@@ -1,0 +1,37 @@
+# Laravel
+/vendor
+/node_modules
+/public/build
+/public/hot
+/storage/*.key
+.env
+.env.backup
+.phpunit.result.cache
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python IA
+__pycache__/
+*.pyc
+
+# Unity (por si acaso)
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+
+# Dataset pesado
+datasets/
+uploads/
+models/
+weights/
